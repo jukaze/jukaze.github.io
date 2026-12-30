@@ -6,12 +6,12 @@
   <title>Tukain — @jukaze</title>
   <meta
     name="description"
-    content="Perfil de Tukain (@jukaze) com os apps criados com o Google AI Studio: tasks, notes e finance."
+    content="Perfil de Tukain (@jukaze) com os apps criados com o Google AI Studio: tasks, notes, finance e ciclo21."
   />
   <meta property="og:title" content="Tukain — @jukaze" />
   <meta
     property="og:description"
-    content="Perfil de Tukain (@jukaze) com os apps criados com o Google AI Studio: tasks, notes e finance."
+    content="Perfil de Tukain (@jukaze) com os apps criados com o Google AI Studio: tasks, notes, finance e ciclo21."
   />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#221f22" media="(prefers-color-scheme: dark)" />
@@ -435,18 +435,23 @@
     }
 
     .lang-seg-java {
-      width: 56.7%;
+      width: 65.3%;
       background: var(--orange);
     }
 
     .lang-seg-html {
-      width: 40.1%;
+      width: 31.2%;
       background: var(--pink);
     }
 
     .lang-seg-make {
-      width: 3.2%;
+      width: 3.3%;
       background: var(--green);
+    }
+
+    .lang-seg-ts {
+      width: 0.2%;
+      background: var(--cyan);
     }
 
     .lang-legend {
@@ -487,6 +492,10 @@
 
     .lang-dot.make {
       background: var(--green);
+    }
+
+    .lang-dot.ts {
+      background: var(--cyan);
     }
 
     .lang-pct {
@@ -777,6 +786,31 @@
                   </td>
                   <td class="project-desc">App de finanças e acompanhamento de mensalidades</td>
                 </tr>
+
+                <tr>
+                  <td class="col-icon">
+                    <span class="project-icon" title="ciclo21">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" aria-label="Ícone de ciclo21">
+                        <rect x="0.5" y="0.5" width="43" height="43" rx="15.5" fill="#2D2A2E" stroke="#3D3A3E" />
+                        <circle cx="22" cy="22" r="9" fill="none" stroke="#FF6188" stroke-width="2" />
+                        <rect x="17" y="19" width="10" height="6" rx="3" fill="#A9DC76" />
+                      </svg>
+                    </span>
+                  </td>
+                  <td class="project-name-cell">
+                    <a class="project-link" href="https://github.com/jukaze/ciclo21" target="_blank" rel="noopener noreferrer">ciclo21</a>
+                    <span class="project-sep" aria-hidden="true">·</span>
+                    <a class="app-link" href="https://jukaze.github.io/ciclo21/" target="_blank" rel="noopener noreferrer">
+                      Abrir app
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" y1="14" x2="21" y2="3" />
+                      </svg>
+                    </a>
+                  </td>
+                  <td class="project-desc">App para acompanhamento de uso do Ciclo21</td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -805,7 +839,7 @@
                     </svg>
                     Repositórios públicos
                   </span>
-                  <span class="stat-value">3</span>
+                  <span class="stat-value">6</span>
                 </div>
                 <div class="stat-row">
                   <span class="stat-label">
@@ -834,23 +868,28 @@
 
             <div class="stat-panel">
               <h3 class="stat-panel-title">Linguagens nos repositórios</h3>
-              <div class="lang-bar" role="img" aria-label="Java 56,7%, HTML 40,1%, Makefile 3,2%">
-                <span class="lang-seg-java" title="Java: 56,7%"></span>
-                <span class="lang-seg-html" title="HTML: 40,1%"></span>
-                <span class="lang-seg-make" title="Makefile: 3,2%"></span>
+              <div class="lang-bar" role="img" aria-label="Java 65,3%, HTML 31,2%, Makefile 3,3%, TypeScript 0,2%">
+                <span class="lang-seg-java" title="Java: 65,3%"></span>
+                <span class="lang-seg-html" title="HTML: 31,2%"></span>
+                <span class="lang-seg-make" title="Makefile: 3,3%"></span>
+                <span class="lang-seg-ts" title="TypeScript: 0,2%"></span>
               </div>
               <div class="lang-legend">
                 <span class="lang-item">
                   <span class="lang-name"><span class="lang-dot java"></span>Java</span>
-                  <span class="lang-pct">56,7%</span>
+                  <span class="lang-pct">65,3%</span>
                 </span>
                 <span class="lang-item">
                   <span class="lang-name"><span class="lang-dot html"></span>HTML</span>
-                  <span class="lang-pct">40,1%</span>
+                  <span class="lang-pct">31,2%</span>
                 </span>
                 <span class="lang-item">
                   <span class="lang-name"><span class="lang-dot make"></span>Makefile</span>
-                  <span class="lang-pct">3,2%</span>
+                  <span class="lang-pct">3,3%</span>
+                </span>
+                <span class="lang-item">
+                  <span class="lang-name"><span class="lang-dot ts"></span>TypeScript</span>
+                  <span class="lang-pct">0,2%</span>
                 </span>
               </div>
             </div>
@@ -929,6 +968,17 @@
                 </svg>
               </span>
               <span>JavaScript</span>
+            </div>
+
+            <!-- TypeScript -->
+            <div class="skill-item">
+              <span class="skill-box" title="TypeScript">
+                <svg viewBox="0 0 128 128" aria-label="TypeScript">
+                  <rect width="128" height="128" rx="14" fill="#3178C6" />
+                  <path fill="#FFFFFF" d="M22.5 55.6v9.9h16.6v44.4h11.9V65.5h16.6v-9.9H22.5zm79.6 10.7c-2.6-2.6-6.2-4-10.8-4-4.7 0-8.4 1.3-11.2 3.8-2.8 2.5-4.2 5.9-4.2 10.1 0 3.7 1.2 6.7 3.5 8.8 2.1 2 5.4 3.6 10 4.9 3.8 1.1 6.3 2.1 7.5 3 1.2.9 1.8 2.1 1.8 3.8 0 1.8-.7 3.2-2.2 4.2-1.5 1-3.5 1.5-6.2 1.5-3.1 0-5.9-.8-8.6-2.4-2.1-1.3-3.7-2.8-4.9-4.4l-6.3 7c1.6 2.6 4.1 4.9 7.6 6.8 3.5 1.9 7.6 2.9 12.2 2.9 5.5 0 10-1.4 13.5-4.2 3.5-2.8 5.2-6.6 5.2-11.4 0-3.7-1.1-6.7-3.4-9-2.2-2.3-5.9-4.2-11-5.6-3.7-1-6.2-1.9-7.4-2.7-1.2-.8-1.8-1.9-1.8-3.3 0-1.5.6-2.7 1.9-3.6 1.3-.9 3-1.4 5.2-1.4 2.4 0 4.6.6 6.6 1.7 1.5.8 2.8 1.9 3.9 3.2l6.1-6.7c-1.3-1.7-2.9-3.1-4.8-4.2z" />
+                </svg>
+              </span>
+              <span>TypeScript</span>
             </div>
           </div>
         </section>
